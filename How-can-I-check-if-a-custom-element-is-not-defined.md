@@ -1,5 +1,3 @@
-### How can I check if a custom element is not defined
-
 When a custom element is not defined you can use the query selector to find it using this selector `:not(:defined)`
 
 While you can `defer` the custom element from loading right away and use the sample below to wait for all custom elements to be loaded,
