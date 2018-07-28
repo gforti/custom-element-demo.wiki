@@ -54,7 +54,7 @@ For a more full featured template something like this can work.
                 }
             </style>
             <article>
-                <h1>{{title}}</h1>
+                <h1>CustomComponent</h1>
                 <slot></slot>
             </article>
         `;
