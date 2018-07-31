@@ -1,5 +1,6 @@
 This ties in with 
 
+https://github.com/gforti/custom-element-demo/wiki/How-do-you-recommend-getting-data-from-a-custom-element
 
 So the idea is you might have a custom element where the user has to click on a button to submit some data entered in a text field.
 
