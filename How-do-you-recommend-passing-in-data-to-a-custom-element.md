@@ -2,7 +2,7 @@ The way of passing data to html tags is by attributes.  With custom elements you
 1. Attributes
 2. Custom function
 
-### Attributes
+## Attributes
 
 A nice feature of custom elements is being able to watch for mutations on attributes.
 
@@ -74,7 +74,7 @@ setInterval(()=>{
 }, 1000)
 ```
 
-> If you wanted to create getter/setter or use non data attributes you can!
+### If you wanted to create getter/setter or use non data attributes you can!
 
 ```html
 <score-card score="0"></score-card>
@@ -103,3 +103,9 @@ set score(newValue) {
     this.setAttribute('score', newValue);
 }
 ```
+
+## Custom Function
+
+The idea is you would pass the data into a function and have it render.  If you are doing this and not using attributes you lose the benefit of mutation listeners.
+
+> Do not use custom elements to manage data, use a service.  Custom elements are just to display data.
