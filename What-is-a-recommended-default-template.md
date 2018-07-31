@@ -39,8 +39,8 @@ For a more full featured template something like this can work.
 ```js
 (async () => {
     /*
-     * <script src="custom-component.element.js" defer></script>
      * <custom-component></custom-component>
+     * <script src="custom-component.element.js"></script>
      */
     function generateTemplate() {
 
@@ -74,6 +74,11 @@ For a more full featured template something like this can work.
         this.render()
     }
 
+    disconnectedCallback() {
+      // remove event listeners
+        console.log('Custom element removed from page.');
+    }
+
     adoptedCallback() {
         console.log('Custom element moved to new page.');
     }
@@ -87,11 +92,6 @@ For a more full featured template something like this can work.
             this.render()
         }
         console.log(`${attr} was changed from ${oldValue} to ${newValue}!`)
-    }
-
-    disconnectedCallback() {
-      // remove event listeners
-        console.log('Custom element removed from page.');
     }
 
     render() {
