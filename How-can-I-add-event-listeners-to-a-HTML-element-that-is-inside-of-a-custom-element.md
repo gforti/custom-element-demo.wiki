@@ -25,8 +25,8 @@ class PasswordReveal extends HTMLElement {
     }
 
    get inputElement() {
-        return this.input
-    }
+      return this.input
+   }
 }
 
 window.customElements.define('password-reveal', PasswordReveal);
