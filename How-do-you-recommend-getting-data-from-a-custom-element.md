@@ -1,6 +1,6 @@
 You can either
 1. Send data from a custom event
-2. create a public function to return data.
+2. Create a public function to return data.
 
 ## Custom Event
 
@@ -41,3 +41,33 @@ todoList.addEventListener('todo-submit', (e)=> {
 ```
 
 ## Public Function
+
+The idea here is to have a function you can call to get data, but this would still require some way of knowing when to collect the data, which requires a custom event.  This would work for a use case when you just want to be able to collect the data when you want to.
+
+```js
+submitTodoItem() {
+    this.dispatchEvent(new CustomEvent('todo-submit'))
+}
+
+getTodoData() {
+    return { 
+               todoValue: this.todoInput.value,
+               someOtherValue: value
+           }
+}
+```
+
+So outside of the custom element we can call the function
+
+```js
+let todoList = document.querySelector('todo-list')
+const data = todoList.getTodoData()
+```
+
+or
+
+```js
+todoList.addEventListener('todo-submit', ()=> {
+    todoService.addTodo(todoList.getTodoData())
+})
+```
