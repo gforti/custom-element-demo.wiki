@@ -32,7 +32,7 @@ Notice how we can also send the data in the detail object
 So outside of the custom element we can listen to the events
 ```js
 let todoList = document.querySelector('todo-list')
-todoList.addEventListener('add-submit', (e)=> {
+todoList.addEventListener('todo-submit', (e)=> {
     console.log(e.detail)
     todoService.addTodo(e.detail)
 })
