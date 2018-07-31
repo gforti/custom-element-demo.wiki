@@ -1,3 +1,9 @@
+You can either
+1. Send data from a custom event
+2. create a public function to return data.
+
+## Custom Event
+
 So the idea is you might have a custom element where the user has to click on a button to submit some data entered in a text field.
 
 ```html
@@ -33,3 +39,5 @@ todoList.addEventListener('todo-submit', (e)=> {
     todoService.addTodo(e.detail)
 })
 ```
+
+## Public Function
