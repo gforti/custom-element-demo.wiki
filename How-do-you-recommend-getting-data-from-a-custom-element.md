@@ -71,3 +71,5 @@ todoList.addEventListener('todo-submit', ()=> {
     todoService.addTodo(todoList.getTodoData())
 })
 ```
+
+> To manage data or business logic, use a service
