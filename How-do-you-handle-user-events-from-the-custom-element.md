@@ -1,6 +1,6 @@
 This ties in with 
 
-https://github.com/gforti/custom-element-demo/wiki/How-do-you-recommend-getting-data-from-a-custom-element
+[How do you recommend getting data from a custom element](https://github.com/gforti/custom-element-demo/wiki/How-do-you-recommend-getting-data-from-a-custom-element)
 
 So the idea is you might have a custom element where the user has to click on a button to submit some data entered in a text field.
 
@@ -27,7 +27,7 @@ submitTodoItem() {
 }
 ```
 Notice how we can also send the data in the detail object
-> More info: https://developer.mozilla.org/en-US/docs/Web/Guide/Events/Creating_and_triggering_events
+> More info: [MDN - Creating and triggering events](https://developer.mozilla.org/en-US/docs/Web/Guide/Events/Creating_and_triggering_events)
 
 So outside of the custom element we can listen to the events
 ```js
